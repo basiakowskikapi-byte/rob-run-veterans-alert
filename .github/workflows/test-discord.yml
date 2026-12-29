@@ -1,0 +1,17 @@
+
+name: ROB RUN Discord Test
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send test notification
+        env:
+          WEBHOOK: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: |
+          curl -f -H "Content-Type: application/json" \
+            -d '{"content":"✅ **ROB RUN ALERT TEST**\n🇪🇺 EU Veterans + 🇺🇸 NA Veterans\nDiscord connection is working!"}' \
+            "$WEBHOOK"
