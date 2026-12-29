@@ -1,0 +1,232 @@
+{
+  "EU-5617": {
+    "id": "5617",
+    "region": "EU",
+    "name": "Golden Costa"
+  },
+  "EU-5548": {
+    "id": "5548",
+    "region": "EU",
+    "name": "Shady Plains"
+  },
+  "EU-1187": {
+    "id": "1187",
+    "region": "EU",
+    "name": "Iron Costa"
+  },
+  "EU-6068": {
+    "id": "6068",
+    "region": "EU",
+    "name": "Crimson Valley"
+  },
+  "EU-6756": {
+    "id": "6756",
+    "region": "EU",
+    "name": "San Peak"
+  },
+  "EU-6955": {
+    "id": "6955",
+    "region": "EU",
+    "name": "Shady Tierra"
+  },
+  "EU-1824": {
+    "id": "1824",
+    "region": "EU",
+    "name": "Wild Canyon"
+  },
+  "EU-3359": {
+    "id": "3359",
+    "region": "EU",
+    "name": "Burning Creek"
+  },
+  "EU-5533": {
+    "id": "5533",
+    "region": "EU",
+    "name": "Crimson Peak"
+  },
+  "EU-1681": {
+    "id": "1681",
+    "region": "EU",
+    "name": "Santa Springs"
+  },
+  "EU-2895": {
+    "id": "2895",
+    "region": "EU",
+    "name": "Crimson Creek"
+  },
+  "EU-2823": {
+    "id": "2823",
+    "region": "EU",
+    "name": "Hidden Sol"
+  },
+  "EU-6984": {
+    "id": "6984",
+    "region": "EU",
+    "name": "Hidden Cerro"
+  },
+  "EU-4912": {
+    "id": "4912",
+    "region": "EU",
+    "name": "Wild Monte"
+  },
+  "EU-5210": {
+    "id": "5210",
+    "region": "EU",
+    "name": "Hidden Mirador"
+  },
+  "EU-1464": {
+    "id": "1464",
+    "region": "EU",
+    "name": "Wild Pueblo"
+  },
+  "EU-6030": {
+    "id": "6030",
+    "region": "EU",
+    "name": "Los Rocas"
+  },
+  "EU-6252": {
+    "id": "6252",
+    "region": "EU",
+    "name": "Iron Desierto"
+  },
+  "EU-4900": {
+    "id": "4900",
+    "region": "EU",
+    "name": "Nuevo Canyon"
+  },
+  "EU-2535": {
+    "id": "2535",
+    "region": "EU",
+    "name": "Silver Rio"
+  },
+  "EU-1754": {
+    "id": "1754",
+    "region": "EU",
+    "name": "Burning Loma"
+  },
+  "EU-3842": {
+    "id": "3842",
+    "region": "EU",
+    "name": "Sunny Springs"
+  },
+  "EU-1740": {
+    "id": "1740",
+    "region": "EU",
+    "name": "Grand Loma"
+  },
+  "EU-5337": {
+    "id": "5337",
+    "region": "EU",
+    "name": "Pine Rios"
+  },
+  "EU-1496": {
+    "id": "1496",
+    "region": "EU",
+    "name": "San Laguna"
+  },
+  "NA-3729": {
+    "id": "3729",
+    "region": "NA",
+    "name": "Santa Loma"
+  },
+  "NA-5257": {
+    "id": "5257",
+    "region": "NA",
+    "name": "Nuevo Mirador"
+  },
+  "NA-3163": {
+    "id": "3163",
+    "region": "NA",
+    "name": "Iron Tierra"
+  },
+  "NA-4174": {
+    "id": "4174",
+    "region": "NA",
+    "name": "Lone Tierra"
+  },
+  "NA-3498": {
+    "id": "3498",
+    "region": "NA",
+    "name": "Broken Costa"
+  },
+  "NA-1584": {
+    "id": "1584",
+    "region": "NA",
+    "name": "Lone Desierto"
+  },
+  "NA-7058": {
+    "id": "7058",
+    "region": "NA",
+    "name": "Sunny Creek"
+  },
+  "NA-2894": {
+    "id": "2894",
+    "region": "NA",
+    "name": "Desert Monte"
+  },
+  "NA-2818": {
+    "id": "2818",
+    "region": "NA",
+    "name": "Lone Mesa"
+  },
+  "NA-7066": {
+    "id": "7066",
+    "region": "NA",
+    "name": "Shadow Bahia"
+  },
+  "NA-6705": {
+    "id": "6705",
+    "region": "NA",
+    "name": "Dusty Canyon"
+  },
+  "NA-6276": {
+    "id": "6276",
+    "region": "NA",
+    "name": "Hidden Rocas"
+  },
+  "NA-6665": {
+    "id": "6665",
+    "region": "NA",
+    "name": "Stormy Canyon"
+  },
+  "NA-1961": {
+    "id": "1961",
+    "region": "NA",
+    "name": "Rocky Campos"
+  },
+  "NA-1525": {
+    "id": "1525",
+    "region": "NA",
+    "name": "Los Rio"
+  },
+  "NA-3346": {
+    "id": "3346",
+    "region": "NA",
+    "name": "Hidden Bahia"
+  },
+  "NA-3210": {
+    "id": "3210",
+    "region": "NA",
+    "name": "Dusty Campos"
+  },
+  "NA-6791": {
+    "id": "6791",
+    "region": "NA",
+    "name": "Shadow Rio"
+  },
+  "NA-2492": {
+    "id": "2492",
+    "region": "NA",
+    "name": "Stormy Peak"
+  },
+  "NA-4351": {
+    "id": "4351",
+    "region": "NA",
+    "name": "Los Heights"
+  },
+  "NA-6577": {
+    "id": "6577",
+    "region": "NA",
+    "name": "Crimson Costa"
+  }
+}
