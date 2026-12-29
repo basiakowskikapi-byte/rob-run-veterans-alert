@@ -228,5 +228,50 @@
     "id": "6577",
     "region": "NA",
     "name": "Crimson Costa"
+  },
+  "EU-1310": {
+    "id": "1310",
+    "region": "EU",
+    "name": "Crimson Creek"
+  },
+  "EU-6678": {
+    "id": "6678",
+    "region": "EU",
+    "name": "Los Mesa"
+  },
+  "NA-2158": {
+    "id": "2158",
+    "region": "NA",
+    "name": "Burning Cerro"
+  },
+  "NA-5869": {
+    "id": "5869",
+    "region": "NA",
+    "name": "Pine Falls"
+  },
+  "NA-6122": {
+    "id": "6122",
+    "region": "NA",
+    "name": "San Tierra"
+  },
+  "NA-3881": {
+    "id": "3881",
+    "region": "NA",
+    "name": "Alta Costa"
+  },
+  "NA-4728": {
+    "id": "4728",
+    "region": "NA",
+    "name": "Santa Canyon"
+  },
+  "NA-4153": {
+    "id": "4153",
+    "region": "NA",
+    "name": "Coastal Bahia"
+  },
+  "NA-2082": {
+    "id": "2082",
+    "region": "NA",
+    "name": "Desert Ridge"
   }
 }
