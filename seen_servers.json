@@ -308,5 +308,45 @@
     "id": "2009",
     "region": "NA",
     "name": "Iron Heights"
+  },
+  "EU-6681": {
+    "id": "6681",
+    "region": "EU",
+    "name": "Shadow Costa"
+  },
+  "EU-1257": {
+    "id": "1257",
+    "region": "EU",
+    "name": "Broken Valley"
+  },
+  "EU-5799": {
+    "id": "5799",
+    "region": "EU",
+    "name": "Santa Rocas"
+  },
+  "EU-3751": {
+    "id": "3751",
+    "region": "EU",
+    "name": "Hidden Mesa"
+  },
+  "EU-4475": {
+    "id": "4475",
+    "region": "EU",
+    "name": "Iron Mirador"
+  },
+  "EU-2487": {
+    "id": "2487",
+    "region": "EU",
+    "name": "Crimson Tierra"
+  },
+  "NA-3063": {
+    "id": "3063",
+    "region": "NA",
+    "name": "Desert Rio"
+  },
+  "NA-2642": {
+    "id": "2642",
+    "region": "NA",
+    "name": "Sunny Peak"
   }
 }
