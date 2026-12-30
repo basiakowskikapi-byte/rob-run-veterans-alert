@@ -373,5 +373,30 @@
     "id": "4707",
     "region": "NA",
     "name": "Alta Desierto"
+  },
+  "EU-1155": {
+    "id": "1155",
+    "region": "EU",
+    "name": "Crimson Ridge"
+  },
+  "EU-1401": {
+    "id": "1401",
+    "region": "EU",
+    "name": "Rocky Cerro"
+  },
+  "NA-3858": {
+    "id": "3858",
+    "region": "NA",
+    "name": "Shady Creek"
+  },
+  "NA-3969": {
+    "id": "3969",
+    "region": "NA",
+    "name": "Shadow Bahia"
+  },
+  "NA-4718": {
+    "id": "4718",
+    "region": "NA",
+    "name": "Shady Bahia"
   }
 }
