@@ -398,5 +398,40 @@
     "id": "4718",
     "region": "NA",
     "name": "Shady Bahia"
+  },
+  "EU-1957": {
+    "id": "1957",
+    "region": "EU",
+    "name": "Iron Desierto"
+  },
+  "EU-5016": {
+    "id": "5016",
+    "region": "EU",
+    "name": "Shadow Heights"
+  },
+  "EU-7015": {
+    "id": "7015",
+    "region": "EU",
+    "name": "Hidden Sol"
+  },
+  "EU-4134": {
+    "id": "4134",
+    "region": "EU",
+    "name": "Shadow Heights"
+  },
+  "EU-3568": {
+    "id": "3568",
+    "region": "EU",
+    "name": "San Mirador"
+  },
+  "EU-4579": {
+    "id": "4579",
+    "region": "EU",
+    "name": "Sunny Heights"
+  },
+  "NA-5209": {
+    "id": "5209",
+    "region": "NA",
+    "name": "Rocky Loma"
   }
 }
